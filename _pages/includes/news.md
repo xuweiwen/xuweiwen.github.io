@@ -1,5 +1,6 @@
 <h2 id="news">{% include icon.html name="fire" %} News</h2>
 
+- [Dec. 2026] I am honored to receive the Hugh W. and Edna M. Donnan Fellowship from Purdue University!
 - [Dec. 2026] I will be attending the WACV 2027 Doctoral Consortium in Orlando, Florida.
 - [July 2026] I will be joining Google as a Student Researcher for this fall.
 - [Apr. 2026] Two papers were accepted at ICIP 2026. 
