@@ -6,3 +6,4 @@
   ![Google logo]({{ "/images/university-logos/google.svg" | relative_url }})
 
   </div>
+  - Generative 4D reconstruction from monocular video.

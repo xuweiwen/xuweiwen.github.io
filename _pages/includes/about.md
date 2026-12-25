@@ -1,6 +1,6 @@
 <h2 id="about-me" class="visually-hidden">About Me</h2>
 
-I am a Ph.D. candidate in [Elmore Family School of Electrical and Computer Engineering](https://engineering.purdue.edu/ECE) at [Purdue University](https://www.purdue.edu), advised by [Prof. Qi Guo](https://www.qiguo.org/pi). My research interests lie in computational imaging, computer vision, and generative modeling, with a focus on developing practical algorithms and systems for visual perception and 3D/4D reconstruction.
+I am a Ph.D. candidate in [Elmore Family School of Electrical and Computer Engineering](https://engineering.purdue.edu/ECE) at [Purdue University](https://www.purdue.edu), advised by [Prof. Qi Guo](https://www.qiguo.org/pi). My research interests lie in computational imaging, computer vision, and generative modeling. I develop imaging systems and learning-based methods to recover visual information and 3D/4D geometry from limited, noisy, or incomplete observations.
 
 I previously worked as a Student Researcher on the [Android XR](https://www.android.com/xr/) team at [Google](https://about.google/), where I explored generative 4D reconstruction from monocular video, with a particular focus on recovering 3D geometry and motion in occluded regions.
 
