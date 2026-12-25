@@ -18,6 +18,7 @@
   highlight: false
   highlight_text: null
   note: "(*Equal contribution)"
+  contribution: null
   links: 
     - name: arXiv
       url: https://arxiv.org/abs/2612.20413
@@ -41,6 +42,7 @@
   highlight: false
   highlight_text: null
   note: "(*Equal contribution)"
+  contribution: null
   links: 
     - name: Project page
       url: https://d3s.qiguo.org/
@@ -67,6 +69,7 @@
   highlight: false
   highlight_text: null
   note: "(*Equal contribution)"
+  contribution: null
   links: 
     - name: arXiv
       url: https://arxiv.org/abs/2606.00379
@@ -93,6 +96,7 @@
   highlight: false
   highlight_text: null
   note: null
+  contribution: null
   links: 
     - name: arXiv
       url: https://arxiv.org/abs/2511.02065
@@ -114,6 +118,9 @@
   highlight: true
   highlight_text: (Oral, Best Paper Award Candidate)
   note: "(*Equal contribution)"
+  contribution: >-
+    A compact metasurface camera that recovers hyperspectral information together
+    with HDR or polarization information from a single snapshot.
   links: 
     - name: Project page
       url: https://meta-imaging.qiguo.org/
@@ -138,6 +145,9 @@
   highlight: true
   highlight_text: null
   note: null
+  contribution: >-
+    A representation of boundary shape and blur that lets us estimate depth
+    from two differently focused images in low light.
   links: 
     - name: Project page
       url: https://blurry-edges.qiguo.org/
@@ -163,6 +173,7 @@
   highlight: false
   highlight_text: null
   note: null
+  contribution: null
   links: 
     - name: arXiv
       url: https://arxiv.org/abs/2403.16494
